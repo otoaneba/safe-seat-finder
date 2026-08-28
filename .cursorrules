@@ -1,0 +1,21 @@
+# Safe-Seat-Finder — Project Rules & Architecture
+
+## Tech Stack & Conventions
+- Framework: Next.js 14+ (App Router), TypeScript (Strict Mode), Tailwind CSS.
+- AI SDK: Vercel AI SDK (`ai`, `@ai-sdk/openai`, `@ai-sdk/react`).
+- Schema Validation: Zod for tool definitions and API request contracts.
+- Architecture: Separation of Concerns (UI -> Route Handlers -> Tools -> Services -> Data).
+
+## Key Directory Contracts
+- `src/types/carSeat.ts`: Domain models (`CarSeat`, `SafetyLimits`, `EaseOfUseRatings`, `SeatCategory`).
+- `data/car_seats.json`: Ground truth dataset of 10 NHTSA-rated car seats.
+- `src/lib/services/catalogService.ts`: In-memory indexed query engine (`getById`, `search`, `findRearFacingCandidates`).
+- `src/lib/services/safetyService.ts`: AAP sizing calculations and mode transitions (Rear-Facing, Forward-Facing, Booster).
+- `src/lib/ai/tools.ts`: Zod-validated tool definitions for LLM execution.
+- `src/app/api/chat/route.ts`: Streaming AI endpoint using `streamText()` with `maxSteps: 5`.
+
+## Coding Standards
+- Keep API route handlers thin; delegate all business logic to `src/lib/services/`.
+- Never duplicate interfaces—always import from `@/types/carSeat`.
+- Use functional Tailwind classes; avoid arbitrary values where standard spacing tokens exist.
+- Ensure all AI tools return clean, grounded JSON payloads derived from services.
