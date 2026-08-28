@@ -1,0 +1,319 @@
+[
+  {
+    "id": "chicco-keyfit-30",
+    "name": "KeyFit 30 Infant Car Seat",
+    "brand": "Chicco",
+    "model": "KeyFit 30",
+    "price": 229.99,
+    "category": "infant",
+    "nhtsaRatings": {
+      "overall": 5,
+      "securingChild": 5,
+      "vehicleInstallation": 5,
+      "instructions": 5
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 30,
+      "rearFacingHeightMaxInches": 30
+    },
+    "dimensions": {
+      "weightLbs": 9.6,
+      "widthInches": 17.0,
+      "depthInches": 27.5,
+      "heightInches": 24.0
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": false,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "graco-extend2fit",
+    "name": "Extend2Fit Convertible Car Seat",
+    "brand": "Graco",
+    "model": "Extend2Fit 3-in-1",
+    "price": 199.99,
+    "category": "convertible",
+    "nhtsaRatings": {
+      "overall": 4,
+      "securingChild": 4,
+      "vehicleInstallation": 4,
+      "instructions": 4
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 50,
+      "rearFacingHeightMaxInches": 49,
+      "forwardFacingHarnessWeightMaxLbs": 65,
+      "forwardFacingHarnessHeightMaxInches": 49
+    },
+    "dimensions": {
+      "weightLbs": 19.2,
+      "widthInches": 19.5,
+      "depthInches": 21.5,
+      "heightInches": 23.5
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": false,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "evenflo-revolve360",
+    "name": "Revolve360 Rotational All-in-One",
+    "brand": "Evenflo",
+    "model": "Revolve360",
+    "price": 349.99,
+    "category": "all-in-one",
+    "nhtsaRatings": {
+      "overall": 4,
+      "securingChild": 5,
+      "vehicleInstallation": 4,
+      "instructions": 4
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 40,
+      "rearFacingHeightMaxInches": 40,
+      "forwardFacingHarnessWeightMaxLbs": 65,
+      "forwardFacingHarnessHeightMaxInches": 49,
+      "boosterWeightMaxLbs": 120
+    },
+    "dimensions": {
+      "weightLbs": 29.6,
+      "widthInches": 19.8,
+      "depthInches": 21.0,
+      "heightInches": 25.0
+    },
+    "features": {
+      "rotating360": true,
+      "slimFit3Across": false,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "graco-slimfit3-lx",
+    "name": "SlimFit3 LX 3-in-1 Car Seat",
+    "brand": "Graco",
+    "model": "SlimFit3 LX",
+    "price": 279.99,
+    "category": "all-in-one",
+    "nhtsaRatings": {
+      "overall": 4,
+      "securingChild": 4,
+      "vehicleInstallation": 4,
+      "instructions": 5
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 40,
+      "rearFacingHeightMaxInches": 49,
+      "forwardFacingHarnessWeightMaxLbs": 65,
+      "forwardFacingHarnessHeightMaxInches": 49,
+      "boosterWeightMaxLbs": 100
+    },
+    "dimensions": {
+      "weightLbs": 19.2,
+      "widthInches": 16.7,
+      "depthInches": 20.7,
+      "heightInches": 24.5
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": true,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "britax-boulevard-clicktight",
+    "name": "Boulevard ClickTight Convertible",
+    "brand": "Britax",
+    "model": "Boulevard ClickTight",
+    "price": 369.99,
+    "category": "convertible",
+    "nhtsaRatings": {
+      "overall": 5,
+      "securingChild": 5,
+      "vehicleInstallation": 5,
+      "instructions": 4
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 40,
+      "rearFacingHeightMaxInches": 49,
+      "forwardFacingHarnessWeightMaxLbs": 65,
+      "forwardFacingHarnessHeightMaxInches": 49
+    },
+    "dimensions": {
+      "weightLbs": 29.4,
+      "widthInches": 18.5,
+      "depthInches": 23.0,
+      "heightInches": 23.5
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": false,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "nuna-rava",
+    "name": "RAVA Convertible Car Seat",
+    "brand": "Nuna",
+    "model": "RAVA",
+    "price": 550.00,
+    "category": "convertible",
+    "nhtsaRatings": {
+      "overall": 5,
+      "securingChild": 5,
+      "vehicleInstallation": 5,
+      "instructions": 5
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 50,
+      "rearFacingHeightMaxInches": 49,
+      "forwardFacingHarnessWeightMaxLbs": 65,
+      "forwardFacingHarnessHeightMaxInches": 49
+    },
+    "dimensions": {
+      "weightLbs": 27.2,
+      "widthInches": 19.0,
+      "depthInches": 16.0,
+      "heightInches": 25.0
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": false,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "cybex-sirona-s",
+    "name": "Sirona S 360 Rotational Convertible",
+    "brand": "Cybex",
+    "model": "Sirona S SensorSafe",
+    "price": 549.95,
+    "category": "convertible",
+    "nhtsaRatings": {
+      "overall": 4,
+      "securingChild": 4,
+      "vehicleInstallation": 4,
+      "instructions": 4
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 50,
+      "rearFacingHeightMaxInches": 49,
+      "forwardFacingHarnessWeightMaxLbs": 65,
+      "forwardFacingHarnessHeightMaxInches": 49
+    },
+    "dimensions": {
+      "weightLbs": 30.4,
+      "widthInches": 19.0,
+      "depthInches": 25.5,
+      "heightInches": 25.5
+    },
+    "features": {
+      "rotating360": true,
+      "slimFit3Across": false,
+      "sensorSafe": true,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "clek-foonf",
+    "name": "Foonf Convertible Car Seat",
+    "brand": "Clek",
+    "model": "Foonf",
+    "price": 579.99,
+    "category": "convertible",
+    "nhtsaRatings": {
+      "overall": 4,
+      "securingChild": 4,
+      "vehicleInstallation": 5,
+      "instructions": 4
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 50,
+      "rearFacingHeightMaxInches": 43,
+      "forwardFacingHarnessWeightMaxLbs": 65,
+      "forwardFacingHarnessHeightMaxInches": 49
+    },
+    "dimensions": {
+      "weightLbs": 36.0,
+      "widthInches": 16.9,
+      "depthInches": 17.5,
+      "heightInches": 28.0
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": true,
+      "sensorSafe": false,
+      "machineWashableFabric": false
+    }
+  },
+  {
+    "id": "cosco-scenera-next",
+    "name": "Scenera NEXT Convertible",
+    "brand": "Cosco",
+    "model": "Scenera NEXT",
+    "price": 59.98,
+    "category": "convertible",
+    "nhtsaRatings": {
+      "overall": 3,
+      "securingChild": 3,
+      "vehicleInstallation": 3,
+      "instructions": 4
+    },
+    "limits": {
+      "rearFacingWeightMaxLbs": 40,
+      "rearFacingHeightMaxInches": 40,
+      "forwardFacingHarnessWeightMaxLbs": 40,
+      "forwardFacingHarnessHeightMaxInches": 43
+    },
+    "dimensions": {
+      "weightLbs": 7.0,
+      "widthInches": 17.5,
+      "depthInches": 18.0,
+      "heightInches": 24.0
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": true,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  },
+  {
+    "id": "graco-turbobooster-lx",
+    "name": "TurboBooster LX Highback Booster",
+    "brand": "Graco",
+    "model": "TurboBooster LX",
+    "price": 79.99,
+    "category": "booster",
+    "nhtsaRatings": {
+      "overall": 4,
+      "securingChild": 5,
+      "vehicleInstallation": 4,
+      "instructions": 4
+    },
+    "limits": {
+      "boosterWeightMaxLbs": 100
+    },
+    "dimensions": {
+      "weightLbs": 9.1,
+      "widthInches": 16.7,
+      "depthInches": 15.5,
+      "heightInches": 26.5
+    },
+    "features": {
+      "rotating360": false,
+      "slimFit3Across": false,
+      "sensorSafe": false,
+      "machineWashableFabric": true
+    }
+  }
+]
