@@ -7,7 +7,7 @@
 - Architecture: Separation of Concerns (UI -> Route Handlers -> Tools -> Services -> Data).
 
 ## Key Directory Contracts
-- `src/types/carSeat.ts`: Domain models (`CarSeat`, `SafetyLimits`, `EaseOfUseRatings`, `SeatCategory`).
+- `src/types/carSeats.ts`: Domain models (`CarSeat`, `SafetyLimits`, `EaseOfUseRatings`, `SeatCategory`).
 - `data/car_seats.json`: Ground truth dataset of 10 NHTSA-rated car seats.
 - `src/lib/services/catalogService.ts`: In-memory indexed query engine (`getById`, `search`, `findRearFacingCandidates`).
 - `src/lib/services/safetyService.ts`: AAP sizing calculations and mode transitions (Rear-Facing, Forward-Facing, Booster).

@@ -1,4 +1,4 @@
-export interface safetyLimits {
+export interface SafetyLimits {
   rearFacingWeightMaxLbs?: number;
   rearFacingHeightMaxInches?: number;
   forwardFacingHarnessWeightMaxLbs?: number;
@@ -25,7 +25,7 @@ export interface CarSeat {
   model: string;
   category: SeatCategory;
   nhtsaRatings: EaseOfUseRatings;
-  limits: safetyLimits;
+  limits: SafetyLimits;
   dimensions: {
     weightLbs: number
     widthInches: number

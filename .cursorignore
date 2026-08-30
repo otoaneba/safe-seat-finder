@@ -1,0 +1,16 @@
+# Ignore raw data files & static fixtures
+data/
+*.json
+!package.json
+!tsconfig.json
+
+# Ignore large blueprints & planning docs from automatic indexing
+blueprint.md
+docs/
+
+# Ignore build artifacts and lockfiles
+node_modules/
+.next/
+dist/
+package-lock.json
+*.lock

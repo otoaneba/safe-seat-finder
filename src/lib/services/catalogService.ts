@@ -1,4 +1,5 @@
 import rawSeats from '../../../data/car_seats.json';
+import { carSeatsSchema } from '@/lib/schemas/carSeatSchema';
 import { CarSeat, SeatCategory, StarRating } from '@/types/carSeats';
 
 export interface SearchCriteria {
@@ -6,16 +7,17 @@ export interface SearchCriteria {
   maxPrice?: number;
   minPrice?: number;
   minOverallRating?: StarRating;
+  maxWidthInches?: number;
   rotating360?: boolean;
   slimFit3Across?: boolean;
   sensorSafe?: boolean;
-  brand?: string;
+  brand?: CarSeat['brand'];
 }
 
 // ---------------------------------------------------------------------------
 // In-Memory Index Structures (Built once on module load)
 // ---------------------------------------------------------------------------
-const seats: CarSeat[] = rawSeats as CarSeat[];
+const seats: CarSeat[] = carSeatsSchema.parse(rawSeats);
 
 // 1. O(1) Primary Key Lookup Map
 const idIndex = new Map<string, CarSeat>();
@@ -103,6 +105,12 @@ export const catalogService = {
       if (
         criteria.minOverallRating !== undefined &&
         seat.nhtsaRatings.overall < criteria.minOverallRating
+      ) {
+        return false;
+      }
+      if (
+        criteria.maxWidthInches !== undefined &&
+        seat.dimensions.widthInches > criteria.maxWidthInches
       ) {
         return false;
       }
